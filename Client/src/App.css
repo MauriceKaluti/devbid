@@ -1,0 +1,27 @@
+/* Prevent layout shift when lightbox opens */
+body {
+  overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+/* Reserve space for scrollbar to avoid shift when body overflow changes */
+body {
+  padding-right: var(--scrollbar-width, 0px)!important;
+}
+
+.yarl__no_scroll{
+
+      padding-right: 0px!important;
+}
+
+/* When lightbox is open, compensate for scrollbar */
+.yarl__container {
+  /* This ensures the lightbox doesn't trigger body scroll changes */
+}
+
+body.yarl__open {
+  overflow: hidden;
+  padding-right: var(--scrollbar-width, 0px);
+}
+
+/* Optional: Better - use a class added by the library or add manually */
+

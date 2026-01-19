@@ -1,0 +1,186 @@
+/* ================================================
+   EXTRA 80+ BACKGROUND COLOR CLASSES (2025 Edition)
+   ================================================ */
+
+.bg-purple          { background-color: #6f42c1 !important; }
+.bg-indigo          { background-color: #6610f2 !important; }
+.bg-violet          { background-color: #8b46ff !important; }
+.bg-lavender        { background-color: #c79fff !important; }
+.bg-pink            { background-color: #d63384 !important; }
+.bg-rose            { background-color: #e91e63 !important; }
+.bg-coral           { background-color: #ff6b6b !important; }
+.bg-orange          { background-color: #fd7e14 !important; }
+.bg-amber           { background-color: #ffb300 !important; }
+.bg-yellow          { background-color: #ffc107 !important; }
+.bg-lime            { background-color: #a3de83 !important; }
+.bg-teal            { background-color: #20c997 !important; }
+.bg-cyan            { background-color: #0dcaf0 !important; }
+.bg-turquoise       { background-color: #17a2b8 !important; }
+.bg-sky             { background-color: #0dbde0 !important; }
+.bg-navy            { background-color: #0d3b66 !important; }
+.bg-slate           { background-color: #2d3748 !important; }
+.bg-graphite        { background-color: #4a5568 !important; }
+.bg-emerald         { background-color: #10b981 !important; }
+.bg-mint            { background-color: #00d1b2 !important; }
+.bg-fuchsia         { background-color: #c026d3 !important; }
+.bg-magenta         { background-color: #d946ef !important; }
+
+/* Basics & Newly Added */
+.bg-red             { background-color: #dc3545 !important; }
+.bg-green           { background-color: #28a745 !important; }
+.bg-blue            { background-color: #007bff !important; }
+.bg-gray            { background-color: #6c757d !important; }
+.bg-brown           { background-color: #8b4513 !important; }
+.bg-gold            { background-color: #ffd700 !important; }
+.bg-silver          { background-color: #c0c0c0 !important; }
+.bg-maroon          { background-color: #800000 !important; } /* Added: Classic maroon */
+.bg-burgundy        { background-color: #800020 !important; } /* Deep red-purple */
+.bg-crimson         { background-color: #dc143c !important; }
+.bg-olive           { background-color: #808000 !important; }
+.bg-khaki           { background-color: #f0e68c !important; }
+.bg-ivory           { background-color: #fffff0 !important; }
+.bg-plum            { background-color: #dda0dd !important; }
+.bg-orchid          { background-color: #da70d6 !important; }
+.bg-salmon          { background-color: #fa8072 !important; }
+.bg-aqua            { background-color: #00ffff !important; }
+.bg-azure           { background-color: #f0ffff !important; }
+.bg-tan             { background-color: #d2b48c !important; }
+.bg-sienna          { background-color: #a0522d !important; }
+.bg-chocolate       { background-color: #d2691e !important; }
+
+
+/* Pastels & Soft Colors */
+.bg-pastel-pink     { background-color: #f8d7da !important; }
+.bg-pastel-blue     { background-color: #d1ecf1 !important; }
+.bg-pastel-green    { background-color: #d4edda !important; }
+.bg-pastel-yellow   { background-color: #fff3cd !important; }
+.bg-pastel-purple   { background-color: #e8daff !important; }
+.bg-pastel-orange   { background-color: #ffe5b4 !important; }
+.bg-cream           { background-color: #fff8e7 !important; }
+.bg-beige           { background-color: #f5f5dc !important; }
+
+/* Neons (great for accents) */
+.bg-neon-pink       { background-color: #ff2e63 !important; }
+.bg-neon-blue       { background-color: #00f5ff !important; }
+.bg-neon-green      { background-color: #39ff14 !important; }
+.bg-neon-yellow     { background-color: #f7f700 !important; }
+
+/* Popular Brand Colors */
+.bg-facebook        { background-color: #1877f2 !important; }
+.bg-twitter         { background-color: #1da1f2 !important; }
+.bg-x               { background-color: #000000 !important; } /* new X.com */
+.bg-instagram       { background-color: #e4405f !important; }
+.bg-youtube         { background-color: #ff0000 !important; }
+.bg-tiktok          { background-color: #000000 !important; }
+.bg-whatsapp        { background-color: #25d366 !important; }
+.bg-telegram        { background-color: #0088cc !important; }
+.bg-linkedin        { background-color: #0a66c2 !important; }
+.bg-github          { background-color: #24292e !important; }
+.bg-discord         { background-color: #5865f2 !important; }
+.bg-twitch          { background-color: #9146ff !important; }
+.bg-spotify         { background-color: #1db954 !important; }
+.bg-netflix         { background-color: #e50914 !important; }
+.bg-reddit          { background-color: #ff4500 !important; }
+.bg-pinterest       { background-color: #e60023 !important; }
+
+
+/* Dark Mode Friendly Deep Colors */
+.bg-deep-purple     { background-color: #4c1d95 !important; }
+.bg-deep-blue       { background-color: #1e3a8a !important; }
+.bg-deep-green      { background-color: #166534 !important; }
+.bg-deep-red        { background-color: #991b1b !important; }
+.bg-charcoal        { background-color: #1f2937 !important; }
+
+
+/*Dark Colors*/
+
+/* ================================================
+   EXTRA 80+ BACKGROUND COLOR CLASSES (2025 Edition)
+   ================================================ */
+
+.dark .bg-purple          { background-color: #6f42c1 !important; }
+.dark .bg-indigo          { background-color: #6610f2 !important; }
+.dark .bg-violet          { background-color: #8b46ff !important; }
+.dark .bg-lavender        { background-color: #c79fff !important; }
+.dark .bg-pink            { background-color: #d63384 !important; }
+.dark .bg-rose            { background-color: #e91e63 !important; }
+.dark .bg-coral           { background-color: #ff6b6b !important; }
+.dark .bg-orange          { background-color: #fd7e14 !important; }
+.dark .bg-amber           { background-color: #ffb300 !important; }
+.dark .bg-yellow          { background-color: #ffc107 !important; }
+.dark .bg-lime            { background-color: #a3de83 !important; }
+.dark .bg-teal            { background-color: #20c997 !important; }
+.dark .bg-cyan            { background-color: #0dcaf0 !important; }
+.dark .bg-turquoise       { background-color: #17a2b8 !important; }
+.dark .bg-sky             { background-color: #0dbde0 !important; }
+.dark .bg-navy            { background-color: #0d3b66 !important; }
+.dark .bg-slate           { background-color: #2d3748 !important; }
+.dark .bg-graphite        { background-color: #4a5568 !important; }
+.dark .bg-emerald         { background-color: #10b981 !important; }
+.dark .bg-mint            { background-color: #00d1b2 !important; }
+.dark .bg-fuchsia         { background-color: #c026d3 !important; }
+.dark .bg-magenta         { background-color: #d946ef !important; }
+
+.dark .bg-red             { background-color: #dc3545 !important; }
+.dark .bg-green           { background-color: #28a745 !important; }
+.dark .bg-blue            { background-color: #007bff !important; }
+.dark .bg-gray            { background-color: #6c757d !important; }
+.dark .bg-brown           { background-color: #8b4513 !important; }
+.dark .bg-gold            { background-color: #ffd700 !important; }
+.dark .bg-silver          { background-color: #c0c0c0 !important; }
+.dark .bg-maroon          { background-color: #800000 !important; } /* Added: Classic maroon */
+.dark .bg-burgundy        { background-color: #800020 !important; } /* Deep red-purple */
+.dark .bg-crimson         { background-color: #dc143c !important; }
+.dark .bg-olive           { background-color: #808000 !important; }
+.dark .bg-khaki           { background-color: #f0e68c !important; }
+.dark .bg-ivory           { background-color: #fffff0 !important; }
+.dark .bg-plum            { background-color: #dda0dd !important; }
+.dark .bg-orchid          { background-color: #da70d6 !important; }
+.dark .bg-salmon          { background-color: #fa8072 !important; }
+.dark .bg-aqua            { background-color: #00ffff !important; }
+.dark .bg-azure           { background-color: #f0ffff !important; }
+.dark .bg-tan             { background-color: #d2b48c !important; }
+.dark .bg-sienna          { background-color: #a0522d !important; }
+.dark .bg-chocolate       { background-color: #d2691e !important; }
+
+/* Pastels & Soft Colors */
+.dark .bg-pastel-pink     { background-color: #f8d7da !important; }
+.dark .bg-pastel-blue     { background-color: #d1ecf1 !important; }
+.dark .bg-pastel-green    { background-color: #d4edda !important; }
+.dark .bg-pastel-yellow   { background-color: #fff3cd !important; }
+.dark .bg-pastel-purple   { background-color: #e8daff !important; }
+.dark .bg-pastel-orange   { background-color: #ffe5b4 !important; }
+.dark .bg-cream           { background-color: #fff8e7 !important; }
+.dark .bg-beige           { background-color: #f5f5dc !important; }
+
+/* Neons (great for accents) */
+.dark .bg-neon-pink       { background-color: #ff2e63 !important; }
+.dark .bg-neon-blue       { background-color: #00f5ff !important; }
+.dark .bg-neon-green      { background-color: #39ff14 !important; }
+.dark .bg-neon-yellow     { background-color: #f7f700 !important; }
+
+/* Popular Brand Colors */
+.dark .bg-facebook        { background-color: #1877f2 !important; }
+.dark .bg-twitter         { background-color: #1da1f2 !important; }
+.dark .bg-x               { background-color: #000000 !important; } /* new X.com */
+.dark .bg-instagram       { background-color: #e4405f !important; }
+.dark .bg-youtube         { background-color: #ff0000 !important; }
+.dark .bg-tiktok          { background-color: #000000 !important; }
+.dark .bg-whatsapp        { background-color: #25d366 !important; }
+.dark .bg-telegram        { background-color: #0088cc !important; }
+.dark .bg-linkedin        { background-color: #0a66c2 !important; }
+.dark .bg-github          { background-color: #24292e !important; }
+.dark .bg-discord         { background-color: #5865f2 !important; }
+.dark .bg-twitch          { background-color: #9146ff !important; }
+.dark .bg-spotify         { background-color: #1db954 !important; }
+.dark .bg-netflix         { background-color: #e50914 !important; }
+.dark .bg-reddit          { background-color: #ff4500 !important; }
+.dark .bg-pinterest       { background-color: #e60023 !important; }
+
+
+/* Dark Mode Friendly Deep Colors */
+.dark .bg-deep-purple     { background-color: #4c1d95 !important; }
+.dark .bg-deep-blue       { background-color: #1e3a8a !important; }
+.dark .bg-deep-green      { background-color: #166534 !important; }
+.dark .bg-deep-red        { background-color: #991b1b !important; }
+.dark .bg-charcoal        { background-color: #1f2937 !important; }

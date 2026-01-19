@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/applogo.png" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site App</title>
+
+     <!-- Dynamic Favicon & Meta Description -->
+    <script>
+  (function () {
+    const defaults = {
+      site_name: 'SiteApp',
+      site_tagline: 'All in one website',
+      site_description: 'SiteApp - All in one website',
+      site_favicon_url: '/applogo.png'
+    };
+
+    function applySettings() {
+      try {
+        const raw = localStorage.getItem('siteSettings');
+        const settings = raw ? JSON.parse(raw) : {};
+
+        const siteName = settings.site_name || defaults.site_name;
+        const tagline = settings.site_tagline || defaults.site_tagline;
+        const description = settings.site_description || defaults.site_description;
+        const favicon = settings.site_favicon_url || defaults.site_favicon_url;
+
+        // Update title
+        document.title = tagline ? `${siteName} - ${tagline}` : siteName;
+
+        // Update meta description
+        let metaDesc = document.querySelector("meta[name='description']");
+        if (!metaDesc) {
+          metaDesc = document.createElement('meta');
+          metaDesc.name = 'description';
+          document.head.appendChild(metaDesc);
+        }
+        metaDesc.content = description;
+
+        // === FAVICON: Nuclear option - multiple rel types ===
+        // Remove ALL existing icon links
+        document.querySelectorAll("link[rel*='icon']").forEach(el => el.remove());
+
+        const timestamp = Date.now();
+
+        // 1. Standard icon
+        const link1 = document.createElement('link');
+        link1.rel = 'icon';
+        link1.href = favicon + '?t=' + timestamp;
+        link1.type = favicon.endsWith('.svg') ? 'image/svg+xml' : 'image/png';
+        document.head.appendChild(link1);
+
+        // 2. Shortcut icon (Chrome loves this)
+        const link2 = document.createElement('link');
+        link2.rel = 'shortcut icon';
+        link2.href = favicon + '?t=' + timestamp;
+        document.head.appendChild(link2);
+
+        // 3. Apple touch icon (forces iOS/Safari to update)
+        const link3 = document.createElement('link');
+        link3.rel = 'apple-touch-icon';
+        link3.href = favicon + '?t=' + timestamp;
+        document.head.appendChild(link3);
+
+      } catch (e) {
+        console.warn('Failed to apply site settings:', e);
+      }
+    }
+
+    applySettings();
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'siteSettings') applySettings();
+    });
+
+    window.addEventListener('settingsUpdated', applySettings);
+  })();
+</script>
+      <!-- Apply saved theme BEFORE React even loads -->
+    <script>
+      (function () {
+        const saved = localStorage.getItem('darkMode');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        // console.log(prefersDark);
+
+        if (saved === 'true' || (saved === null && prefersDark)) {
+          document.documentElement.classList.add('dark');
+      // localStorage.setItem('darkMode', 'true');
+          
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
